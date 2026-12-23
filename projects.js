@@ -457,7 +457,76 @@ function setupThemeToggle() {
   syncLabel();
 }
 
+// ── Auto-detect device class & pointer capability ───────────────────────────
+function setupDeviceDetection() {
+  const root = document.documentElement;
+  const coarseMedia = window.matchMedia("(pointer: coarse)");
+
+  function update() {
+    const w = window.innerWidth;
+    root.dataset.device =
+      w <= 640 ? "mobile" : w <= 1024 ? "tablet" : "desktop";
+    root.dataset.input = coarseMedia.matches ? "touch" : "pointer";
+  }
+
+  window.addEventListener("resize", update, { passive: true });
+  coarseMedia.addEventListener("change", update);
+  update();
+}
+
+// ── Mobile navigation drawer toggle ──────────────────────────────────────────
+function setupMobileNav() {
+  const toggle = document.getElementById("nav-toggle");
+  const nav = document.getElementById("primary-nav");
+  if (!toggle || !nav) return;
+
+  function setOpen(open) {
+    toggle.setAttribute("aria-expanded", String(open));
+    toggle.setAttribute(
+      "aria-label",
+      open ? "Close navigation menu" : "Open navigation menu"
+    );
+    nav.classList.toggle("is-open", open);
+  }
+
+  toggle.addEventListener("click", () => {
+    const isOpen = toggle.getAttribute("aria-expanded") === "true";
+    setOpen(!isOpen);
+  });
+
+  for (const link of nav.querySelectorAll("a")) {
+    link.addEventListener("click", () => setOpen(false));
+  }
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+
+  document.addEventListener("click", (e) => {
+    if (
+      toggle.getAttribute("aria-expanded") === "true" &&
+      !nav.contains(e.target) &&
+      !toggle.contains(e.target)
+    ) {
+      setOpen(false);
+    }
+  });
+
+  window.addEventListener(
+    "resize",
+    () => {
+      if (window.innerWidth > 768) setOpen(false);
+    },
+    { passive: true }
+  );
+}
+
 document.addEventListener("DOMContentLoaded", () => {
+  setupDeviceDetection();
+  setupMobileNav();
   renderFeatured();
   setupDirectory();
   setupThemeToggle();
