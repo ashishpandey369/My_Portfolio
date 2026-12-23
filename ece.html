@@ -16,10 +16,10 @@
       r.dataset.input = window.matchMedia && window.matchMedia("(pointer: coarse)").matches ? "touch" : "pointer";
     })();
   </script>
-  <meta name="description" content="Deep Electronics &amp; Communication Engineering (ECE) profile of Ashish Pandey — I2C, SPI, I2S, UART, LoRa mesh, BLE GATT, WebSockets, Spartan-6 LX FPGA, Xilinx PlanAhead, KiCad, DSP, and embedded systems.">
+  <meta name="description" content="Deep Electronics &amp; Communication Engineering (ECE) profile of Ashish Pandey — I2C, SPI, I2S, UART, LoRa mesh, BLE GATT, WebSockets, Spartan-6 LX FPGA, Xilinx PlanAhead, KiCad, DSP, and project-level implementations.">
   <title>ECE &amp; Protocols | Ashish Pandey</title>
   <link rel="icon" type="image/png" href="assets/profile.png">
-  <link rel="stylesheet" href="styles.css?v=5">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
@@ -78,7 +78,7 @@
           <p class="eyebrow">Electronics &amp; Communication Engineering · Deep Technical Profile</p>
           <h1 id="ece-heading" class="hero-title">ECE, Protocols &amp; Hardware Architecture</h1>
           <p class="hero-lead">
-            A detailed breakdown of the embedded buses, RF/wireless protocols, FPGA workflows, signal conditioning, PCB fabrication, and instrumentation behind my hardware and systems work.
+            Each protocol below shows the exact projects where I implemented it. Click <strong>View More</strong> on any protocol to inspect how it was built and open the repository.
           </p>
         </div>
         <div class="hero-actions">
@@ -94,7 +94,7 @@
       <div class="section-head">
         <div>
           <h2 id="wired-buses-heading" class="section-title">Board-Level &amp; Wired Communication Protocols</h2>
-          <p class="section-subtitle">Low-level peripheral interfacing, display/sensor buses, digital audio, and serial telemetry used across ESP32, ESP32-S3, and ESP8266 builds.</p>
+          <p class="section-subtitle">Low-level peripheral buses, digital audio, GNSS serial streams, and IR hardware protocols.</p>
         </div>
       </div>
 
@@ -102,46 +102,66 @@
         <article class="detail-card">
           <span class="detail-meta">Synchronous Two-Wire Bus</span>
           <h3>I2C (Inter-Integrated Circuit)</h3>
-          <ul>
-            <li>Configured explicit SDA/SCL bus pinouts (e.g. GPIO 21/22 on ESP32) with <code>Wire.h</code> for multi-peripheral communication.</li>
-            <li>Integrated SSD1306 OLED displays, I2C character LCDs (<code>LiquidCrystal_I2C</code>), and MLX90640 IR thermal sensor arrays.</li>
+          <p>Explicit SDA/SCL bus interfacing for OLED displays, character LCDs, and infrared thermal arrays.</p>
+          <ul class="card-projects" aria-label="Projects using I2C">
+            <li>UAV Energy Harvesting</li>
+            <li>IR Universal Remote</li>
+            <li>ESP32 Thermal Imaging</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="i2c">View More →</button>
+          </div>
         </article>
 
         <article class="detail-card">
           <span class="detail-meta">High-Speed Four-Wire Bus</span>
           <h3>SPI (Serial Peripheral Interface)</h3>
-          <ul>
-            <li>Wired and debugged multi-device SPI buses with dedicated <code>SCK</code>, <code>MOSI</code>, <code>MISO</code>, and chip-select (<code>CS</code>) lines.</li>
-            <li>Used for LoRa RF transceivers (CS/RST/DIO0/DIO1), high-refresh TFT screens (ILI9341, ST7735, ST7789), and SD card logging.</li>
+          <p>Isolated HSPI and SPI buses with dedicated chip-select lines for LoRa transceivers, TFT screens, and SD cards.</p>
+          <ul class="card-projects" aria-label="Projects using SPI">
+            <li>Pocket Node</li>
+            <li>All-in-One Testing</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="spi">View More →</button>
+          </div>
         </article>
 
         <article class="detail-card">
           <span class="detail-meta">Digital Audio Bus</span>
           <h3>I2S (Inter-IC Sound)</h3>
-          <ul>
-            <li>Interfaced INMP441 digital MEMS microphones over dedicated <code>BCLK</code>, <code>WS/LRC</code>, and <code>SD</code> lines on ESP32-S3.</li>
-            <li>Built push-to-talk (PTT) live voice capture pipelines feeding both LoRa voice transmission and on-device ESP-SR speech workflows.</li>
+          <p>Full-duplex I2S0 audio capture from INMP441 MEMS microphones and playback on MAX98357A speaker amps.</p>
+          <ul class="card-projects" aria-label="Projects using I2S">
+            <li>Pocket Node</li>
+            <li>All-in-One Testing</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="i2s">View More →</button>
+          </div>
         </article>
 
         <article class="detail-card">
           <span class="detail-meta">Asynchronous Serial &amp; GNSS</span>
           <h3>UART, NMEA &amp; USB-CDC</h3>
-          <ul>
-            <li>Parsed real-time NMEA GPS sentences from NEO-6M modules via <code>TinyGPSPlus</code> for location tracking and RTC time sync.</li>
-            <li>Configured high-baud UART streams (115200 / 921600 bps) and native USB-CDC boot diagnostics on ESP32-S3.</li>
+          <p>NEO-6M GPS NMEA parsing, high-baud serial logging, and native ESP32-S3 USB-CDC diagnostics.</p>
+          <ul class="card-projects" aria-label="Projects using UART">
+            <li>Women Safety Node</li>
+            <li>All-in-One Testing</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="uart">View More →</button>
+          </div>
         </article>
 
         <article class="detail-card">
           <span class="detail-meta">Optical Consumer Control</span>
           <h3>Infrared (IR) Carrier Protocols</h3>
-          <ul>
-            <li>Captured, decoded, and re-transmitted multi-vendor IR remote frames using <code>IRremoteESP8266</code> (<code>IRrecv</code> / <code>IRsend</code>).</li>
-            <li>Added signal noise filtering and double-confirm state debouncing for reliable appliance control.</li>
+          <p>IRrecv/IRsend frame capture and modulated transmission with hardware debounce and EEPROM storage.</p>
+          <ul class="card-projects" aria-label="Projects using IR">
+            <li>IR Universal Remote</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="ir">View More →</button>
+          </div>
         </article>
       </div>
     </section>
@@ -158,37 +178,54 @@
         <article class="detail-card">
           <span class="detail-meta">Sub-GHz Long-Range RF</span>
           <h3>LoRa &amp; Off-Grid Mesh Networking</h3>
-          <ul>
-            <li>Built LoRa radio layers with <code>RadioLib</code> supporting node identity (from eFuse MAC), text pings, and voice packets.</li>
-            <li>Designed off-grid mesh communication workflows in <strong>Pocket Node</strong> for areas without cellular coverage.</li>
+          <p>SX1278 LoRa peer discovery, RSSI/SNR link tracking, and compressed PTT voice transmission.</p>
+          <ul class="card-projects" aria-label="Projects using LoRa">
+            <li>Pocket Node</li>
+            <li>All-in-One Testing</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="lora">View More →</button>
+          </div>
         </article>
 
         <article class="detail-card">
           <span class="detail-meta">2.4 GHz Short-Range</span>
           <h3>BLE (Bluetooth Low Energy) &amp; GATT</h3>
-          <ul>
-            <li>Implemented BLE GATT servers with command and notification characteristics, subscription checks, and IO security capabilities.</li>
-            <li>Synchronized BLE callbacks safely with hardware loops using <code>portMUX_TYPE</code> critical sections in <strong>IR Universal Remote</strong>.</li>
+          <p>Custom BLE GATT server with command/notify characteristics and thread-safe critical sections.</p>
+          <ul class="card-projects" aria-label="Projects using BLE">
+            <li>IR Universal Remote</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="ble">View More →</button>
+          </div>
         </article>
 
         <article class="detail-card">
           <span class="detail-meta">Local &amp; Provisioning Networks</span>
           <h3>Wi-Fi AP/STA, Captive Portal, mDNS &amp; NTP</h3>
-          <ul>
-            <li>Built SoftAP + <code>DNSServer</code> captive portals and <code>ESPmDNS</code> discovery for zero-config browser access to embedded devices.</li>
-            <li>Implemented Wi-Fi Network Time Protocol (NTP) clock synchronization on ESP8266 and GNSS-backed timekeeping on ESP32.</li>
+          <p>SoftAP DNS captive portals, local mDNS naming, and NTP/GNSS clock synchronization.</p>
+          <ul class="card-projects" aria-label="Projects using Wi-Fi">
+            <li>UAV Energy Harvesting</li>
+            <li>Women Safety Node</li>
+            <li>ESP8266 Alarm Clock</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="wifi">View More →</button>
+          </div>
         </article>
 
         <article class="detail-card">
           <span class="detail-meta">Bidirectional Telemetry</span>
           <h3>WebSockets, HTTP/HTTPS &amp; JSON</h3>
-          <ul>
-            <li>Streamed real-time sensor telemetry and audio/status data over <code>WebSocketsServer</code> and lightweight embedded HTTP servers.</li>
-            <li>Built structured JSON payloads (<code>ArduinoJson</code>) and secure TLS client requests (<code>WiFiClientSecure</code> / <code>HTTPClient</code>).</li>
+          <p>Real-time full-duplex socket telemetry, JSON serialization, and TLS webhook alert delivery.</p>
+          <ul class="card-projects" aria-label="Projects using WebSockets">
+            <li>Women Safety Node</li>
+            <li>All-in-One Testing</li>
+            <li>ESP32 Thermal Imaging</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="websockets">View More →</button>
+          </div>
         </article>
       </div>
     </section>
@@ -205,38 +242,54 @@
         <article class="detail-card">
           <span class="detail-meta">Programmable Logic</span>
           <h3>Spartan-6 LX FPGA &amp; Xilinx PlanAhead</h3>
-          <ul>
-            <li>Worked hands-on with <strong>Spartan-6 LX</strong> FPGA hardware using <strong>Xilinx PlanAhead</strong>.</li>
-            <li>Experienced in RTL synthesis, I/O pin planning, UCF timing/pin constraints, implementation, and bitstream generation.</li>
+          <p>Digital logic implementation, RTL synthesis, I/O pin planning, and UCF constraints on Spartan-6 LX.</p>
+          <ul class="card-projects" aria-label="FPGA work">
+            <li>Spartan-6 LX Lab Workflows</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="fpga">View More →</button>
+          </div>
         </article>
 
         <article class="detail-card">
           <span class="detail-meta">Mixed-Signal &amp; Sensors</span>
           <h3>ADC Conditioning &amp; Calibration</h3>
-          <ul>
-            <li>Configured ESP32 12-bit <code>ADC1</code> channels with <code>ADC_11db</code> attenuation and resistor-divider scaling (e.g. 50k/12k up to 16V).</li>
-            <li>Implemented zero-offset and noise-floor rejection (~142–165 mV thresholding) for accurate battery and charger sensing.</li>
-            <li>Integrated tensile force load cells (Design Roots, Bengaluru), pulse sensors, and MLX90640 thermal arrays.</li>
+          <p>Scaled resistor dividers, ESP32 ADC1 noise-floor rejection, load-cell force sensing, and pulse IBI tracking.</p>
+          <ul class="card-projects" aria-label="Projects using ADC conditioning">
+            <li>UAV Energy Harvesting</li>
+            <li>Tensile Tester (Design Roots)</li>
+            <li>Women Safety Node</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="adc">View More →</button>
+          </div>
         </article>
 
         <article class="detail-card">
           <span class="detail-meta">Power &amp; Electromagnetics</span>
           <h3>Energy Harvesting &amp; Power Management</h3>
-          <ul>
-            <li>Developed mutual-induction pickup coil energy harvesting from high-voltage AC transmission line magnetic fields (<strong>UAV Energy Harvesting</strong>).</li>
-            <li>Built 3-cell battery monitoring, 3-second hold power-latching circuits, and PWM TFT backlight control (sleep to 100%).</li>
+          <p>Mutual-induction AC line pickup coils, 3S battery monitoring, 3-second hold power latching, and PWM backlight.</p>
+          <ul class="card-projects" aria-label="Projects using power electronics">
+            <li>UAV Energy Harvesting</li>
+            <li>All-in-One Testing</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="power">View More →</button>
+          </div>
         </article>
 
         <article class="detail-card">
           <span class="detail-meta">Signal Processing &amp; Storage</span>
           <h3>MATLAB DSP &amp; Non-Volatile Memory</h3>
-          <ul>
-            <li>Applied multi-domain signal analysis in <strong>MATLAB</strong> for early detection of progressive PCB degradation (<strong>PCB-DegradeDSP</strong>).</li>
-            <li>Managed persistent on-chip configuration across power cycles using ESP32 NVS (<code>Preferences</code>) and <code>EEPROM</code>.</li>
+          <p>Multi-domain PCB degradation signal analysis in MATLAB plus EEPROM and ESP32 NVS persistence.</p>
+          <ul class="card-projects" aria-label="Projects using DSP and NVS">
+            <li>PCB-DegradeDSP</li>
+            <li>IR Universal Remote</li>
+            <li>Women Safety Node</li>
           </ul>
+          <div class="card-actions-end">
+            <button type="button" class="view-more-btn" data-protocol="dsp">View More →</button>
+          </div>
         </article>
       </div>
     </section>
@@ -278,6 +331,22 @@
     </section>
   </main>
 
+  <dialog id="protocol-dialog" class="protocol-dialog" closedby="any" aria-labelledby="dialog-title">
+    <div class="dialog-header">
+      <div>
+        <span id="dialog-category" class="detail-meta">Protocol</span>
+        <h2 id="dialog-title" class="dialog-title">Implementation Details</h2>
+      </div>
+      <form method="dialog">
+        <button type="submit" class="dialog-close" aria-label="Close details dialog">Close</button>
+      </form>
+    </div>
+    <div class="dialog-body">
+      <p id="dialog-intro"></p>
+      <div id="dialog-projects" class="impl-list"></div>
+    </div>
+  </dialog>
+
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>&copy; 2026 Ashish Pandey</span>
@@ -285,6 +354,7 @@
     </div>
   </footer>
 
-  <script src="projects.js?v=5" defer></script>
+  <script src="projects.js?v=6" defer></script>
+  <script src="ece.js?v=6" defer></script>
 </body>
 </html>
