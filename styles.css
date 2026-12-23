@@ -727,6 +727,67 @@
     color: var(--color-text);
   }
 
+  .nav-links a[aria-current="page"] {
+    color: var(--color-text);
+    font-weight: 700;
+  }
+
+  .section-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.94rem;
+    font-weight: 600;
+    text-decoration: none;
+    min-block-size: 44px;
+  }
+
+  .section-action:hover {
+    text-decoration: underline;
+  }
+
+  .detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+
+  .detail-card {
+    background-color: var(--color-bg-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    padding: clamp(1.25rem, 2.5vw, 1.6rem);
+    display: grid;
+    gap: 0.7rem;
+    align-content: start;
+  }
+
+  .detail-card h3 {
+    font-size: 1.08rem;
+    font-weight: 700;
+  }
+
+  .detail-meta {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--color-accent);
+  }
+
+  .detail-card ul {
+    padding-inline-start: 1.2rem;
+    display: grid;
+    gap: 0.4rem;
+    font-size: 0.93rem;
+  }
+
+  .contact-actions {
+    margin-block-start: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
   .footer-inner {
     display: flex;
     flex-wrap: wrap;

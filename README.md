@@ -4,7 +4,8 @@ Static portfolio website for **Ashish Pandey** (`@ashishpandey369`), built with 
 
 ## Structure
 
-- `index.html` — Main portfolio page (About, Featured Work, All Projects directory, Technical Focus, Contact)
+- `index.html` — Main portfolio page (About, Selected Work, All 25 Projects directory, Technical Focus, Contact)
+- `experience.html` — Dedicated details page (KiCad PCB design, PCBMat CNC, Mach3, LinuxCNC, Creo Parametric, RDWorks, vinyl printing, Design Roots Bengaluru collaboration, CMTI Hackathon, teaching basic electronics, and IDT mentorship)
 - `styles.css` — Layered CSS with automatic Light/Dark mode and responsive layout
 - `projects.js` — Structured list of all 25 projects, category filter, search, and theme toggle
 - `assets/profile.png` — Developer profile photo

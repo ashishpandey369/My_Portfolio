@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content =
+        localStorage.getItem("color-scheme") ?? "light dark";
+    } catch (_) {}
+  </script>
+  <meta name="description" content="Detailed engineering profile of Ashish Pandey — PCB design with KiCad, Mach3/LinuxCNC/PCBMat CNC milling, Creo Parametric, RDWorks, Design Roots Bengaluru collaboration, CMTI Hackathon, and teaching.">
+  <title>Experience &amp; Lab | Ashish Pandey</title>
+  <link rel="icon" type="image/png" href="assets/profile.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span>Ashish Pandey</span>
+        <span class="brand-handle">@ashishpandey369</span>
+      </a>
+
+      <div class="nav-group">
+        <nav aria-label="Primary">
+          <ul class="nav-links">
+            <li><a href="index.html#featured">Featured</a></li>
+            <li><a href="index.html#projects">Projects</a></li>
+            <li><a href="index.html#capabilities">Capabilities</a></li>
+            <li><a href="experience.html" aria-current="page">Experience &amp; Lab</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+          <span class="theme-icon-moon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </span>
+          <span class="theme-icon-sun" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </span>
+          <span class="visually-hidden">Toggle theme</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <section class="section" aria-labelledby="profile-heading">
+      <div>
+        <p class="eyebrow">Hands-On Hardware · Industry Collaboration · Teaching &amp; Hackathons</p>
+        <h1 id="profile-heading" class="hero-title">Experience, Fabrication &amp; Leadership</h1>
+        <p class="hero-lead">
+          Beyond software repositories, my engineering work spans schematic-to-board PCB manufacturing, CNC machining, 3D CAD, industry hardware delivery, hackathons, and mentoring undergraduate students.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://wa.me/918667298507?text=Hi%20Ashish%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer">WhatsApp Me</a>
+          <a class="btn btn-secondary" href="index.html#projects">Browse All 25 Projects</a>
+          <a class="btn btn-secondary" href="index.html">Back to Home</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="industry-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="industry-heading" class="section-title">Industry Collaboration</h2>
+          <p class="section-subtitle">Applied hardware and firmware engineering delivered in collaboration with industry partners.</p>
+        </div>
+      </div>
+
+      <div class="detail-grid">
+        <article class="detail-card">
+          <span class="detail-meta">Bengaluru · Major Collaborative Project</span>
+          <h3>Design Roots Company</h3>
+          <p>
+            Collaborated with <strong>Design Roots</strong> (Bengaluru) on a major engineering project building an <strong>ESP32-based Tensile Testing Machine</strong> for material testing and force evaluation.
+          </p>
+          <ul>
+            <li>Engineered embedded acquisition and instrumentation around the ESP32 platform for real-time tensile force measurement.</li>
+            <li>Bridged mechanical test-rig requirements with reliable embedded firmware and testing workflows.</li>
+          </ul>
+          <p>
+            <a href="https://github.com/ashishpandey369/tesile-tester-usingesp32" target="_blank" rel="noopener noreferrer">View Tensile Tester Repository →</a>
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="fabrication-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="fabrication-heading" class="section-title">PCB Design, CNC Milling &amp; Digital Fabrication</h2>
+          <p class="section-subtitle">End-to-end hardware prototyping from CAD and schematic layout to machined enclosures and milled circuit boards.</p>
+        </div>
+      </div>
+
+      <div class="detail-grid">
+        <article class="detail-card">
+          <span class="detail-meta">Electronics &amp; Board Prototyping</span>
+          <h3>PCB Design &amp; CNC Milling</h3>
+          <ul>
+            <li><strong>KiCad:</strong> Schematic capture, footprint assignment, multi-layer PCB layout, and Gerber/fabrication export.</li>
+            <li><strong>PCBMat CNC:</strong> Rapid in-house PCB isolation milling, drilling, and physical board prototyping.</li>
+            <li><strong>Mach3 CNC Milling:</strong> G-code setup, toolpath calibration, zeroing, and precision milling operations.</li>
+            <li><strong>LinuxCNC:</strong> Machine configuration, real-time motion control workflows, and CNC machining execution.</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Mechanical CAD &amp; Shop Floor</span>
+          <h3>3D Modeling, Laser Cutting &amp; Vinyl</h3>
+          <ul>
+            <li><strong>Creo Parametric:</strong> Parametric 3D part modeling, mechanical assemblies, and enclosure design for hardware builds.</li>
+            <li><strong>RDWorks (Laser Cutting):</strong> Vector preparation, kerf/power/speed tuning, and laser-cut fabrication for structural parts and enclosures.</li>
+            <li><strong>Vinyl Printing:</strong> Design prep and production for custom labels, device markings, and project branding panels.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="community-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="community-heading" class="section-title">Hackathons, Teaching &amp; IDT Mentorship</h2>
+          <p class="section-subtitle">Building technical culture through competitions, classroom instruction, and design-thinking outreach.</p>
+        </div>
+      </div>
+
+      <div class="detail-grid">
+        <article class="detail-card">
+          <span class="detail-meta">National Manufacturing &amp; Tech Event</span>
+          <h3>CMTI Hackathon Participant</h3>
+          <p>
+            Participated in the <strong>CMTI (Central Manufacturing Technology Institute) Hackathon</strong>, applying rapid hardware-software prototyping and problem solving under tight engineering timelines.
+          </p>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Undergraduate Instruction</span>
+          <h3>Teaching Basic Electronics (1st-Year UG)</h3>
+          <p>
+            Taught foundational electronics to 1st-year undergraduate students — covering practical circuit building, core electronic components, breadboarding, measurements, and hands-on debugging.
+          </p>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Innovation &amp; Design Thinking</span>
+          <h3>IDT Awareness &amp; Student Guidance</h3>
+          <p>
+            Conducted awareness and mentoring sessions on <strong>Innovation &amp; Design Thinking (IDT)</strong>, helping peers move from problem discovery and ideation to tangible hardware/software prototypes.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="contact-heading" class="section-title">One-Click Contact</h2>
+          <p class="section-subtitle">Available for embedded/IoT builds, PCB/CAD prototyping, mobile &amp; web projects, and engineering roles.</p>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div>
+          <h3>Start a Conversation</h3>
+          <p>Tap WhatsApp for an instant message, or reach out via email, phone, or LinkedIn.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/918667298507?text=Hi%20Ashish%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+            <a class="btn btn-secondary" href="mailto:arindia.in@gmail.com">Send Email</a>
+          </div>
+        </div>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">WhatsApp</span>
+            <a href="https://wa.me/918667298507?text=Hi%20Ashish%2C%20I%20visited%20your%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer">+91 8667298507 (One-Click Chat)</a>
+          </li>
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:arindia.in@gmail.com">arindia.in@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-label">Phone</span>
+            <a href="tel:+918667298507">+91 8667298507</a>
+          </li>
+          <li>
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/ashishpandey-369-g/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ashishpandey-369-g</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/ashishpandey369" target="_blank" rel="noopener noreferrer">github.com/ashishpandey369</a>
+          </li>
+          <li>
+            <span class="contact-label">ORCID</span>
+            <a href="https://orcid.org/0009-0002-3898-7181" target="_blank" rel="noopener noreferrer">0009-0002-3898-7181</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ashish Pandey</span>
+      <span><a href="index.html">Home &amp; All Projects</a> · Zero external trackers</span>
+    </div>
+  </footer>
+
+  <script src="projects.js" defer></script>
+</body>
+</html>
