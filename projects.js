@@ -157,25 +157,27 @@ const PROJECTS = [
     image: null,
   },
   {
-    name: "Scheduler",
+    name: "Scheduler App",
     category: "mobile-ai",
-    visibility: "Private",
+    visibility: "Google Play",
     featured: false,
     description:
       "Personal countdown timer and daily routine management mobile app built to track long-term goals and everyday habits.",
-    tags: ["Flutter", "Dart", "Productivity"],
+    tags: ["Flutter", "Dart", "Productivity", "Google Play"],
     url: null,
+    playUrl: "https://play.google.com/store/apps/details?id=com.ashish.schedule",
     image: null,
   },
   {
-    name: "BhagavadGPT",
+    name: "Bhagvad GPT (BhagavadGPT)",
     category: "mobile-ai",
-    visibility: "Public",
+    visibility: "Google Play",
     featured: false,
     description:
-      "Conversational guidance application built with TypeScript, paired with dedicated Google Play compliance documentation.",
-    tags: ["TypeScript", "AI", "App"],
+      "Conversational spiritual and educational guidance application built with TypeScript, live on the Google Play Store.",
+    tags: ["TypeScript", "AI", "Google Play"],
     url: "https://github.com/ashishpandey369/BhagavadGPT",
+    playUrl: "https://play.google.com/store/apps/details?id=com.ashish.bhagvadgpt",
     image: null,
   },
   {
@@ -328,14 +330,31 @@ function createProjectCard(project) {
   }
   footer.appendChild(tagList);
 
-  if (project.url) {
-    const link = document.createElement("a");
-    link.className = "project-link";
-    link.href = project.url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    link.textContent = "View Repository";
-    footer.appendChild(link);
+  if (project.playUrl || project.url) {
+    const linksWrap = document.createElement("div");
+    linksWrap.className = "project-links";
+
+    if (project.playUrl) {
+      const playLink = document.createElement("a");
+      playLink.className = "project-link";
+      playLink.href = project.playUrl;
+      playLink.target = "_blank";
+      playLink.rel = "noopener noreferrer";
+      playLink.textContent = "Google Play";
+      linksWrap.appendChild(playLink);
+    }
+
+    if (project.url) {
+      const link = document.createElement("a");
+      link.className = "project-link";
+      link.href = project.url;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.textContent = "View Repository";
+      linksWrap.appendChild(link);
+    }
+
+    footer.appendChild(linksWrap);
   } else {
     const note = document.createElement("span");
     note.className = "project-note";
