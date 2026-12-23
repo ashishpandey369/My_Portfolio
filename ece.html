@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      document.querySelector('meta[name="color-scheme"]').content =
+        localStorage.getItem("color-scheme") ?? "light dark";
+    } catch (_) {}
+    (function () {
+      var r = document.documentElement;
+      var w = window.innerWidth;
+      r.dataset.device = w <= 640 ? "mobile" : (w <= 1024 ? "tablet" : "desktop");
+      r.dataset.input = window.matchMedia && window.matchMedia("(pointer: coarse)").matches ? "touch" : "pointer";
+    })();
+  </script>
+  <meta name="description" content="Deep Electronics &amp; Communication Engineering (ECE) profile of Ashish Pandey — I2C, SPI, I2S, UART, LoRa mesh, BLE GATT, WebSockets, Spartan-6 LX FPGA, Xilinx PlanAhead, KiCad, DSP, and embedded systems.">
+  <title>ECE &amp; Protocols | Ashish Pandey</title>
+  <link rel="icon" type="image/png" href="assets/profile.png">
+  <link rel="stylesheet" href="styles.css?v=5">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span>Ashish Pandey</span>
+        <span class="brand-handle">@ashishpandey369</span>
+      </a>
+
+      <div class="header-controls">
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+          <span class="theme-icon-moon" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            </svg>
+          </span>
+          <span class="theme-icon-sun" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </span>
+          <span class="visually-hidden">Toggle theme</span>
+        </button>
+
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+          <svg class="nav-icon-open" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+          <svg class="nav-icon-close" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18"/>
+          </svg>
+          <span class="nav-toggle-label">Menu</span>
+        </button>
+      </div>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html#strengths">ECE Strengths</a></li>
+          <li><a href="ece.html" aria-current="page">ECE &amp; Protocols</a></li>
+          <li><a href="index.html#apps">Google Play Apps</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="experience.html">Experience &amp; Lab</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container main-content">
+    <section class="section" aria-labelledby="ece-heading">
+      <div>
+        <div class="hero-intro">
+          <p class="eyebrow">Electronics &amp; Communication Engineering · Deep Technical Profile</p>
+          <h1 id="ece-heading" class="hero-title">ECE, Protocols &amp; Hardware Architecture</h1>
+          <p class="hero-lead">
+            A detailed breakdown of the embedded buses, RF/wireless protocols, FPGA workflows, signal conditioning, PCB fabrication, and instrumentation behind my hardware and systems work.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="index.html#projects">Browse Hardware &amp; Software Projects</a>
+          <a class="btn btn-secondary" href="experience.html">Lab, CNC &amp; Industry Experience</a>
+          <a class="btn btn-secondary" href="https://orcid.org/0009-0002-3898-7181" target="_blank" rel="noopener noreferrer">ORCID Profile</a>
+          <a class="btn btn-secondary" href="index.html">Back to Home</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="wired-buses-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="wired-buses-heading" class="section-title">Board-Level &amp; Wired Communication Protocols</h2>
+          <p class="section-subtitle">Low-level peripheral interfacing, display/sensor buses, digital audio, and serial telemetry used across ESP32, ESP32-S3, and ESP8266 builds.</p>
+        </div>
+      </div>
+
+      <div class="detail-grid">
+        <article class="detail-card">
+          <span class="detail-meta">Synchronous Two-Wire Bus</span>
+          <h3>I2C (Inter-Integrated Circuit)</h3>
+          <ul>
+            <li>Configured explicit SDA/SCL bus pinouts (e.g. GPIO 21/22 on ESP32) with <code>Wire.h</code> for multi-peripheral communication.</li>
+            <li>Integrated SSD1306 OLED displays, I2C character LCDs (<code>LiquidCrystal_I2C</code>), and MLX90640 IR thermal sensor arrays.</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">High-Speed Four-Wire Bus</span>
+          <h3>SPI (Serial Peripheral Interface)</h3>
+          <ul>
+            <li>Wired and debugged multi-device SPI buses with dedicated <code>SCK</code>, <code>MOSI</code>, <code>MISO</code>, and chip-select (<code>CS</code>) lines.</li>
+            <li>Used for LoRa RF transceivers (CS/RST/DIO0/DIO1), high-refresh TFT screens (ILI9341, ST7735, ST7789), and SD card logging.</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Digital Audio Bus</span>
+          <h3>I2S (Inter-IC Sound)</h3>
+          <ul>
+            <li>Interfaced INMP441 digital MEMS microphones over dedicated <code>BCLK</code>, <code>WS/LRC</code>, and <code>SD</code> lines on ESP32-S3.</li>
+            <li>Built push-to-talk (PTT) live voice capture pipelines feeding both LoRa voice transmission and on-device ESP-SR speech workflows.</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Asynchronous Serial &amp; GNSS</span>
+          <h3>UART, NMEA &amp; USB-CDC</h3>
+          <ul>
+            <li>Parsed real-time NMEA GPS sentences from NEO-6M modules via <code>TinyGPSPlus</code> for location tracking and RTC time sync.</li>
+            <li>Configured high-baud UART streams (115200 / 921600 bps) and native USB-CDC boot diagnostics on ESP32-S3.</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Optical Consumer Control</span>
+          <h3>Infrared (IR) Carrier Protocols</h3>
+          <ul>
+            <li>Captured, decoded, and re-transmitted multi-vendor IR remote frames using <code>IRremoteESP8266</code> (<code>IRrecv</code> / <code>IRsend</code>).</li>
+            <li>Added signal noise filtering and double-confirm state debouncing for reliable appliance control.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="wireless-net-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="wireless-net-heading" class="section-title">RF, Wireless &amp; Network Protocols</h2>
+          <p class="section-subtitle">Long-range off-grid links, short-range mobile pairing, and real-time embedded web telemetry.</p>
+        </div>
+      </div>
+
+      <div class="detail-grid">
+        <article class="detail-card">
+          <span class="detail-meta">Sub-GHz Long-Range RF</span>
+          <h3>LoRa &amp; Off-Grid Mesh Networking</h3>
+          <ul>
+            <li>Built LoRa radio layers with <code>RadioLib</code> supporting node identity (from eFuse MAC), text pings, and voice packets.</li>
+            <li>Designed off-grid mesh communication workflows in <strong>Pocket Node</strong> for areas without cellular coverage.</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">2.4 GHz Short-Range</span>
+          <h3>BLE (Bluetooth Low Energy) &amp; GATT</h3>
+          <ul>
+            <li>Implemented BLE GATT servers with command and notification characteristics, subscription checks, and IO security capabilities.</li>
+            <li>Synchronized BLE callbacks safely with hardware loops using <code>portMUX_TYPE</code> critical sections in <strong>IR Universal Remote</strong>.</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Local &amp; Provisioning Networks</span>
+          <h3>Wi-Fi AP/STA, Captive Portal, mDNS &amp; NTP</h3>
+          <ul>
+            <li>Built SoftAP + <code>DNSServer</code> captive portals and <code>ESPmDNS</code> discovery for zero-config browser access to embedded devices.</li>
+            <li>Implemented Wi-Fi Network Time Protocol (NTP) clock synchronization on ESP8266 and GNSS-backed timekeeping on ESP32.</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Bidirectional Telemetry</span>
+          <h3>WebSockets, HTTP/HTTPS &amp; JSON</h3>
+          <ul>
+            <li>Streamed real-time sensor telemetry and audio/status data over <code>WebSocketsServer</code> and lightweight embedded HTTP servers.</li>
+            <li>Built structured JSON payloads (<code>ArduinoJson</code>) and secure TLS client requests (<code>WiFiClientSecure</code> / <code>HTTPClient</code>).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="fpga-analog-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="fpga-analog-heading" class="section-title">FPGA, Analog Conditioning, DSP &amp; Power</h2>
+          <p class="section-subtitle">Digital logic, mixed-signal measurement, electromagnetics, and embedded reliability engineering.</p>
+        </div>
+      </div>
+
+      <div class="detail-grid">
+        <article class="detail-card">
+          <span class="detail-meta">Programmable Logic</span>
+          <h3>Spartan-6 LX FPGA &amp; Xilinx PlanAhead</h3>
+          <ul>
+            <li>Worked hands-on with <strong>Spartan-6 LX</strong> FPGA hardware using <strong>Xilinx PlanAhead</strong>.</li>
+            <li>Experienced in RTL synthesis, I/O pin planning, UCF timing/pin constraints, implementation, and bitstream generation.</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Mixed-Signal &amp; Sensors</span>
+          <h3>ADC Conditioning &amp; Calibration</h3>
+          <ul>
+            <li>Configured ESP32 12-bit <code>ADC1</code> channels with <code>ADC_11db</code> attenuation and resistor-divider scaling (e.g. 50k/12k up to 16V).</li>
+            <li>Implemented zero-offset and noise-floor rejection (~142–165 mV thresholding) for accurate battery and charger sensing.</li>
+            <li>Integrated tensile force load cells (Design Roots, Bengaluru), pulse sensors, and MLX90640 thermal arrays.</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Power &amp; Electromagnetics</span>
+          <h3>Energy Harvesting &amp; Power Management</h3>
+          <ul>
+            <li>Developed mutual-induction pickup coil energy harvesting from high-voltage AC transmission line magnetic fields (<strong>UAV Energy Harvesting</strong>).</li>
+            <li>Built 3-cell battery monitoring, 3-second hold power-latching circuits, and PWM TFT backlight control (sleep to 100%).</li>
+          </ul>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Signal Processing &amp; Storage</span>
+          <h3>MATLAB DSP &amp; Non-Volatile Memory</h3>
+          <ul>
+            <li>Applied multi-domain signal analysis in <strong>MATLAB</strong> for early detection of progressive PCB degradation (<strong>PCB-DegradeDSP</strong>).</li>
+            <li>Managed persistent on-chip configuration across power cycles using ESP32 NVS (<code>Preferences</code>) and <code>EEPROM</code>.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tools-cross-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="tools-cross-heading" class="section-title">Fabrication, Industry &amp; Mentorship</h2>
+          <p class="section-subtitle">Turning circuit schematics and CAD models into physical boards, enclosures, and student learning.</p>
+        </div>
+        <a class="section-action" href="experience.html">View Full Fabrication &amp; Lab Page →</a>
+      </div>
+
+      <div class="detail-grid">
+        <article class="detail-card">
+          <span class="detail-meta">ECAD · MCAD · CNC</span>
+          <h3>KiCad, CNC Milling, Creo &amp; Laser</h3>
+          <p>
+            Schematic capture and PCB layout in <strong>KiCad</strong>, isolation milling on <strong>PCBMat CNC</strong>, <strong>Mach3</strong>, and <strong>LinuxCNC</strong>, 3D mechanical modeling in <strong>Creo Parametric</strong>, laser cutting with <strong>RDWorks</strong>, and vinyl printing.
+          </p>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Industry · Hackathon · Teaching</span>
+          <h3>Design Roots, CMTI &amp; UG Mentoring</h3>
+          <p>
+            Delivered an ESP32 Tensile Testing Machine with <strong>Design Roots</strong> (Bengaluru), participated in the <strong>CMTI Hackathon</strong>, taught <strong>basic electronics to 1st-year UG students</strong>, and mentored peers in <strong>IDT (Innovation &amp; Design Thinking)</strong>.
+          </p>
+        </article>
+
+        <article class="detail-card">
+          <span class="detail-meta">Software &amp; Production Apps</span>
+          <h3>Mobile, Web &amp; Google Play</h3>
+          <p>
+            Beyond hardware, built and shipped Android apps (<a href="https://play.google.com/store/apps/details?id=com.ashish.schedule" target="_blank" rel="noopener noreferrer">Scheduler App</a> and <a href="https://play.google.com/store/apps/details?id=com.ashish.bhagvadgpt" target="_blank" rel="noopener noreferrer">Bhagvad GPT</a> on Google Play, plus <a href="https://github.com/ashishpandey369/DocSky" target="_blank" rel="noopener noreferrer">DocSky</a>) along with web and Windows automation utilities.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="section-head">
+        <div>
+          <h2 id="contact-heading" class="section-title">Get in Touch</h2>
+          <p class="section-subtitle">Available for embedded systems, FPGA/PCB builds, IoT prototyping, and software roles.</p>
+        </div>
+      </div>
+
+      <div class="contact-card">
+        <div>
+          <h3>Direct Contact</h3>
+          <p>Reach out directly via WhatsApp, email, phone, or LinkedIn.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="https://wa.me/918667298507?text=Hi%20Ashish%2C%20I%20visited%20your%20ECE%20portfolio%20and%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer">Message on WhatsApp</a>
+            <a class="btn btn-secondary" href="mailto:arindia.in@gmail.com">Send Email</a>
+          </div>
+        </div>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label">Email</span>
+            <a href="mailto:arindia.in@gmail.com">arindia.in@gmail.com</a>
+          </li>
+          <li>
+            <span class="contact-label">Phone</span>
+            <a href="tel:+918667298507">+91 8667298507</a>
+          </li>
+          <li>
+            <span class="contact-label">GitHub</span>
+            <a href="https://github.com/ashishpandey369" target="_blank" rel="noopener noreferrer">github.com/ashishpandey369</a>
+          </li>
+          <li>
+            <span class="contact-label">LinkedIn</span>
+            <a href="https://www.linkedin.com/in/ashishpandey-369-g/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ashishpandey-369-g</a>
+          </li>
+          <li>
+            <span class="contact-label">ORCID</span>
+            <a href="https://orcid.org/0009-0002-3898-7181" target="_blank" rel="noopener noreferrer">0009-0002-3898-7181</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Ashish Pandey</span>
+      <span><a href="index.html">Home</a> · <a href="experience.html">Experience &amp; Lab</a> · Zero external trackers</span>
+    </div>
+  </footer>
+
+  <script src="projects.js?v=5" defer></script>
+</body>
+</html>
