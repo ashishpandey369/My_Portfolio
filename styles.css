@@ -494,18 +494,14 @@
   }
 
   .hero-photo-wrap {
-    inline-size: clamp(230px, 28vw, 310px);
+    inline-size: clamp(240px, 30vw, 330px);
     aspect-ratio: 1 / 1;
-    border-radius: 50%;
-    overflow: clip;
     background: radial-gradient(
-      circle at 50% 52%,
-      #fcf2c9 0%,
-      #f8e6a8 62%,
-      #efd37d 100%
+      circle closest-side at 50% 50%,
+      rgb(251 240 196 / 0.55) 0%,
+      rgb(248 230 168 / 0.35) 58%,
+      transparent 98%
     );
-    border: 3px solid var(--color-border-strong);
-    box-shadow: 0 0 0 6px var(--color-accent-tint), var(--color-shadow-hover);
   }
 
   .hero-photo {
@@ -514,18 +510,17 @@
     aspect-ratio: 1 / 1;
     object-fit: cover;
     object-position: 50% 0%;
-    border-radius: 50%;
     -webkit-mask-image: radial-gradient(
-      circle at 50% 50%,
-      #000 58%,
-      rgb(0 0 0 / 0.72) 80%,
-      rgb(0 0 0 / 0.32) 100%
+      circle closest-side at 50% 50%,
+      #000 56%,
+      rgb(0 0 0 / 0.65) 76%,
+      transparent 99%
     );
     mask-image: radial-gradient(
-      circle at 50% 50%,
-      #000 58%,
-      rgb(0 0 0 / 0.72) 80%,
-      rgb(0 0 0 / 0.32) 100%
+      circle closest-side at 50% 50%,
+      #000 56%,
+      rgb(0 0 0 / 0.65) 76%,
+      transparent 99%
     );
   }
 
