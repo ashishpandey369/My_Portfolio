@@ -165,7 +165,9 @@
     background-repeat: no-repeat;
   }
 
-  h1, h2, h3 {
+  h1,
+  h2,
+  h3 {
     margin-block: 0;
     line-height: 1.25;
     color: var(--color-text);
@@ -178,7 +180,8 @@
     text-wrap: pretty;
   }
 
-  ul, ol {
+  ul,
+  ol {
     margin-block: 0;
     color: var(--color-text-secondary);
   }
@@ -380,6 +383,7 @@
   .theme-icon-sun {
     display: none;
   }
+
   .theme-icon-moon {
     display: inline-flex;
   }
@@ -388,6 +392,7 @@
     :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-icon-sun {
       display: inline-flex;
     }
+
     :root:not(:has(> head > meta[name="color-scheme"][content="light"])) .theme-icon-moon {
       display: none;
     }
@@ -396,6 +401,7 @@
   :root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon-sun {
     display: inline-flex;
   }
+
   :root:has(> head > meta[name="color-scheme"][content="dark"]) .theme-icon-moon {
     display: none;
   }
@@ -408,7 +414,7 @@
     gap: 2rem 3rem;
   }
 
-  .hero > * {
+  .hero>* {
     min-inline-size: 0;
   }
 
@@ -500,18 +506,14 @@
     border: none;
     border-radius: 0;
     box-shadow: none;
-    -webkit-mask-image: radial-gradient(
-      ellipse 52% 72% at 50% 45%,
-      #000 46%,
-      rgb(0 0 0 / 0.6) 65%,
-      transparent 92%
-    );
-    mask-image: radial-gradient(
-      ellipse 52% 72% at 50% 45%,
-      #000 46%,
-      rgb(0 0 0 / 0.6) 65%,
-      transparent 92%
-    );
+    -webkit-mask-image:
+      linear-gradient(to bottom, transparent 0%, #000 10%, #000 92%, transparent 100%),
+      radial-gradient(ellipse 52% 90% at 50% 58%, #000 54%, transparent 96%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+      linear-gradient(to bottom, transparent 0%, #000 10%, #000 92%, transparent 100%),
+      radial-gradient(ellipse 52% 90% at 50% 58%, #000 54%, transparent 96%);
+    mask-composite: intersect;
   }
 
   .hero-meta-strip {
@@ -791,7 +793,7 @@
     box-shadow: var(--color-shadow-card);
   }
 
-  .contact-card > * {
+  .contact-card>* {
     min-inline-size: 0;
   }
 
@@ -859,6 +861,7 @@
   }
 
   @media (prefers-reduced-motion: reduce) {
+
     .project-card,
     .detail-card {
       transition: none;
@@ -1072,6 +1075,7 @@
 
   /* ── Adaptive Device & Touch Refinements ──────────────────────────────── */
   @media (pointer: coarse) {
+
     .theme-toggle,
     .nav-toggle,
     .filter-btn,
