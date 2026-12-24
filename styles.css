@@ -494,26 +494,18 @@
   }
 
   .hero-photo-wrap {
-    inline-size: clamp(270px, 34vw, 390px);
+    inline-size: clamp(230px, 28vw, 310px);
   }
 
   .hero-photo {
     inline-size: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
-    object-position: center top;
-    background: transparent;
-    border: none;
-    border-radius: 0;
-    box-shadow: none;
-    -webkit-mask-image:
-      linear-gradient(to bottom, transparent 0%, #000 10%, #000 92%, transparent 100%),
-      radial-gradient(ellipse 52% 90% at 50% 58%, #000 54%, transparent 96%);
-    -webkit-mask-composite: source-in;
-    mask-image:
-      linear-gradient(to bottom, transparent 0%, #000 10%, #000 92%, transparent 100%),
-      radial-gradient(ellipse 52% 90% at 50% 58%, #000 54%, transparent 96%);
-    mask-composite: intersect;
+    object-position: 50% 0%;
+    background-color: #faf7ef;
+    border-radius: 50%;
+    border: 3px solid var(--color-border-strong);
+    box-shadow: 0 0 0 6px var(--color-accent-tint), var(--color-shadow-hover);
   }
 
   .hero-meta-strip {
@@ -1130,7 +1122,7 @@
       order: -1;
       justify-self: center;
       margin-inline: auto;
-      inline-size: clamp(260px, 78vw, 350px);
+      inline-size: clamp(210px, 58vw, 268px);
     }
 
     .hero-intro {
