@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +9,7 @@
     try {
       document.querySelector('meta[name="color-scheme"]').content =
         localStorage.getItem("color-scheme") ?? "light dark";
-    } catch (_) {}
+    } catch (_) { }
     (function () {
       var r = document.documentElement;
       var w = window.innerWidth;
@@ -16,11 +17,13 @@
       r.dataset.input = window.matchMedia && window.matchMedia("(pointer: coarse)").matches ? "touch" : "pointer";
     })();
   </script>
-  <meta name="description" content="Detailed engineering profile of Ashish Pandey — PCB design with KiCad, Mach3/LinuxCNC/PCBMat CNC milling, Creo Parametric, RDWorks, Design Roots Bengaluru collaboration, CMTI Hackathon, and teaching.">
+  <meta name="description"
+    content="Detailed engineering profile of Ashish Pandey — PCB design with KiCad, Mach3/LinuxCNC/PCBMat CNC milling, Creo Parametric, RDWorks, Design Roots Bengaluru collaboration, CMTI Hackathon, and teaching.">
   <title>Experience &amp; Lab | Ashish Pandey</title>
   <link rel="icon" type="image/png" href="assets/profile.png">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
+
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
@@ -34,25 +37,31 @@
       <div class="header-controls">
         <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
           <span class="theme-icon-moon" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
             </svg>
           </span>
           <span class="theme-icon-sun" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="4"/>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
             </svg>
           </span>
           <span class="visually-hidden">Toggle theme</span>
         </button>
 
-        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
-          <svg class="nav-icon-open" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M4 7h16M4 12h16M4 17h16"/>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+          aria-label="Open navigation menu">
+          <svg class="nav-icon-open" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
           </svg>
-          <svg class="nav-icon-close" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M6 6l12 12M18 6L6 18"/>
+          <svg class="nav-icon-close" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
           </svg>
           <span class="nav-toggle-label">Menu</span>
         </button>
@@ -78,7 +87,8 @@
           <p class="eyebrow">Hands-On Hardware · Industry Collaboration · Teaching &amp; Hackathons</p>
           <h1 id="profile-heading" class="hero-title">Experience, Fabrication &amp; Leadership</h1>
           <p class="hero-lead">
-            Beyond software repositories, my engineering work spans schematic-to-board PCB manufacturing, CNC machining, 3D CAD, industry hardware delivery, hackathons, and mentoring undergraduate students.
+            Beyond software repositories, my engineering work spans schematic-to-board PCB manufacturing, CNC machining,
+            3D CAD, industry hardware delivery, hackathons, and mentoring undergraduate students.
           </p>
         </div>
         <div class="hero-actions">
@@ -93,7 +103,8 @@
       <div class="section-head">
         <div>
           <h2 id="industry-heading" class="section-title">Industry Collaboration</h2>
-          <p class="section-subtitle">Applied hardware and firmware engineering delivered in collaboration with industry partners.</p>
+          <p class="section-subtitle">Applied hardware and firmware engineering delivered in collaboration with industry
+            partners.</p>
         </div>
       </div>
 
@@ -102,14 +113,17 @@
           <span class="detail-meta">Bengaluru · Major Collaborative Project</span>
           <h3>Design Roots Company</h3>
           <p>
-            Collaborated with <strong>Design Roots</strong> (Bengaluru) on a major engineering project building an <strong>ESP32-based Tensile Testing Machine</strong> for material testing and force evaluation.
+            Collaborated with <strong>Design Roots</strong> (Bengaluru) on a major engineering project building an
+            <strong>ESP32-based Tensile Testing Machine</strong> for material testing and force evaluation.
           </p>
           <ul>
-            <li>Engineered embedded acquisition and instrumentation around the ESP32 platform for real-time tensile force measurement.</li>
+            <li>Engineered embedded acquisition and instrumentation around the ESP32 platform for real-time tensile
+              force measurement.</li>
             <li>Bridged mechanical test-rig requirements with reliable embedded firmware and testing workflows.</li>
           </ul>
           <p>
-            <a href="https://github.com/ashishpandey369/tesile-tester-usingesp32" target="_blank" rel="noopener noreferrer">View Tensile Tester Repository →</a>
+            <a href="https://github.com/ashishpandey369/tesile-tester-usingesp32" target="_blank"
+              rel="noopener noreferrer">View Tensile Tester Repository →</a>
           </p>
         </article>
       </div>
@@ -119,7 +133,8 @@
       <div class="section-head">
         <div>
           <h2 id="fabrication-heading" class="section-title">PCB Design, CNC Milling &amp; Digital Fabrication</h2>
-          <p class="section-subtitle">End-to-end hardware prototyping from CAD and schematic layout to machined enclosures and milled circuit boards.</p>
+          <p class="section-subtitle">End-to-end hardware prototyping from CAD and schematic layout to machined
+            enclosures and milled circuit boards.</p>
         </div>
       </div>
 
@@ -128,10 +143,14 @@
           <span class="detail-meta">Electronics &amp; Board Prototyping</span>
           <h3>PCB Design &amp; CNC Milling</h3>
           <ul>
-            <li><strong>KiCad:</strong> Schematic capture, footprint assignment, multi-layer PCB layout, and Gerber/fabrication export.</li>
-            <li><strong>PCBMat CNC:</strong> Rapid in-house PCB isolation milling, drilling, and physical board prototyping.</li>
-            <li><strong>Mach3 CNC Milling:</strong> G-code setup, toolpath calibration, zeroing, and precision milling operations.</li>
-            <li><strong>LinuxCNC:</strong> Machine configuration, real-time motion control workflows, and CNC machining execution.</li>
+            <li><strong>KiCad:</strong> Schematic capture, footprint assignment, multi-layer PCB layout, and
+              Gerber/fabrication export.</li>
+            <li><strong>PCBMat CNC:</strong> Rapid in-house PCB isolation milling, drilling, and physical board
+              prototyping.</li>
+            <li><strong>Mach3 CNC Milling:</strong> G-code setup, toolpath calibration, zeroing, and precision milling
+              operations.</li>
+            <li><strong>LinuxCNC:</strong> Machine configuration, real-time motion control workflows, and CNC machining
+              execution.</li>
           </ul>
         </article>
 
@@ -139,8 +158,10 @@
           <span class="detail-meta">Digital Hardware &amp; Programmable Logic</span>
           <h3>FPGA Development (Spartan-6 LX)</h3>
           <ul>
-            <li><strong>Spartan-6 LX FPGA:</strong> Hands-on digital logic design, hardware verification, and board-level FPGA implementation.</li>
-            <li><strong>Xilinx PlanAhead:</strong> RTL synthesis, I/O pin planning, UCF constraints management, implementation, and bitstream workflow.</li>
+            <li><strong>Spartan-6 LX FPGA:</strong> Hands-on digital logic design, hardware verification, and
+              board-level FPGA implementation.</li>
+            <li><strong>Xilinx PlanAhead:</strong> RTL synthesis, I/O pin planning, UCF constraints management,
+              implementation, and bitstream workflow.</li>
           </ul>
         </article>
 
@@ -148,9 +169,12 @@
           <span class="detail-meta">Mechanical CAD &amp; Shop Floor</span>
           <h3>3D Modeling, Laser Cutting &amp; Vinyl</h3>
           <ul>
-            <li><strong>Creo Parametric:</strong> Parametric 3D part modeling, mechanical assemblies, and enclosure design for hardware builds.</li>
-            <li><strong>RDWorks (Laser Cutting):</strong> Vector preparation, kerf/power/speed tuning, and laser-cut fabrication for structural parts and enclosures.</li>
-            <li><strong>Vinyl Printing:</strong> Design prep and production for custom labels, device markings, and project branding panels.</li>
+            <li><strong>Creo Parametric:</strong> Parametric 3D part modeling, mechanical assemblies, and enclosure
+              design for hardware builds.</li>
+            <li><strong>RDWorks (Laser Cutting):</strong> Vector preparation, kerf/power/speed tuning, and laser-cut
+              fabrication for structural parts and enclosures.</li>
+            <li><strong>Vinyl Printing:</strong> Design prep and production for custom labels, device markings, and
+              project branding panels.</li>
           </ul>
         </article>
       </div>
@@ -160,7 +184,8 @@
       <div class="section-head">
         <div>
           <h2 id="community-heading" class="section-title">Hackathons, Teaching &amp; IDT Mentorship</h2>
-          <p class="section-subtitle">Building technical culture through competitions, classroom instruction, and design-thinking outreach.</p>
+          <p class="section-subtitle">Building technical culture through competitions, classroom instruction, and
+            design-thinking outreach.</p>
         </div>
       </div>
 
@@ -169,7 +194,8 @@
           <span class="detail-meta">National Manufacturing &amp; Tech Event</span>
           <h3>CMTI Hackathon Participant</h3>
           <p>
-            Participated in the <strong>CMTI (Central Manufacturing Technology Institute) Hackathon</strong>, applying rapid hardware-software prototyping and problem solving under tight engineering timelines.
+            Participated in the <strong>CMTI (Central Manufacturing Technology Institute) Hackathon</strong>, applying
+            rapid hardware-software prototyping and problem solving under tight engineering timelines.
           </p>
         </article>
 
@@ -177,7 +203,8 @@
           <span class="detail-meta">Undergraduate Instruction</span>
           <h3>Teaching Basic Electronics (1st-Year UG)</h3>
           <p>
-            Taught foundational electronics to 1st-year undergraduate students — covering practical circuit building, core electronic components, breadboarding, measurements, and hands-on debugging.
+            Taught foundational electronics to 1st-year undergraduate students — covering practical circuit building,
+            core electronic components, breadboarding, measurements, and hands-on debugging.
           </p>
         </article>
 
@@ -185,7 +212,8 @@
           <span class="detail-meta">Innovation &amp; Design Thinking</span>
           <h3>IDT Awareness &amp; Student Guidance</h3>
           <p>
-            Conducted awareness and mentoring sessions on <strong>Innovation &amp; Design Thinking (IDT)</strong>, helping peers move from problem discovery and ideation to tangible hardware/software prototypes.
+            Conducted awareness and mentoring sessions on <strong>Innovation &amp; Design Thinking (IDT)</strong>,
+            helping peers move from problem discovery and ideation to tangible hardware/software prototypes.
           </p>
         </article>
       </div>
@@ -195,10 +223,12 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>&copy; 2026 Ashish Pandey</span>
-      <span><a href="index.html">Home</a> · <a href="ece.html">ECE &amp; Protocols</a> · <a href="contact.html">Contact</a></span>
+      <span><a href="index.html">Home</a> · <a href="ece.html">ECE &amp; Protocols</a> · <a
+          href="contact.html">Contact</a></span>
     </div>
   </footer>
 
   <script src="projects.js?v=5" defer></script>
 </body>
+
 </html>

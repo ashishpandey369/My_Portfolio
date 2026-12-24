@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +9,7 @@
     try {
       document.querySelector('meta[name="color-scheme"]').content =
         localStorage.getItem("color-scheme") ?? "light dark";
-    } catch (_) {}
+    } catch (_) { }
     (function () {
       var r = document.documentElement;
       var w = window.innerWidth;
@@ -16,11 +17,13 @@
       r.dataset.input = window.matchMedia && window.matchMedia("(pointer: coarse)").matches ? "touch" : "pointer";
     })();
   </script>
-  <meta name="description" content="Deep Electronics &amp; Communication Engineering (ECE) profile of Ashish Pandey — I2C, SPI, I2S, UART, LoRa mesh, BLE GATT, WebSockets, Spartan-6 LX FPGA, Xilinx PlanAhead, KiCad, DSP, and project-level implementations.">
+  <meta name="description"
+    content="Deep Electronics &amp; Communication Engineering (ECE) profile of Ashish Pandey — I2C, SPI, I2S, UART, LoRa mesh, BLE GATT, WebSockets, Spartan-6 LX FPGA, Xilinx PlanAhead, KiCad, DSP, and project-level implementations.">
   <title>ECE &amp; Protocols | Ashish Pandey</title>
   <link rel="icon" type="image/png" href="assets/profile.png">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
+
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
 
@@ -34,25 +37,31 @@
       <div class="header-controls">
         <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Switch color theme">
           <span class="theme-icon-moon" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
             </svg>
           </span>
           <span class="theme-icon-sun" aria-hidden="true">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="12" r="4"/>
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
             </svg>
           </span>
           <span class="visually-hidden">Toggle theme</span>
         </button>
 
-        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
-          <svg class="nav-icon-open" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M4 7h16M4 12h16M4 17h16"/>
+        <button id="nav-toggle" class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"
+          aria-label="Open navigation menu">
+          <svg class="nav-icon-open" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
           </svg>
-          <svg class="nav-icon-close" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-            <path d="M6 6l12 12M18 6L6 18"/>
+          <svg class="nav-icon-close" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <path d="M6 6l12 12M18 6L6 18" />
           </svg>
           <span class="nav-toggle-label">Menu</span>
         </button>
@@ -78,13 +87,15 @@
           <p class="eyebrow">Electronics &amp; Communication Engineering · Deep Technical Profile</p>
           <h1 id="ece-heading" class="hero-title">ECE, Protocols &amp; Hardware Architecture</h1>
           <p class="hero-lead">
-            Each protocol below shows the exact projects where I implemented it. Click <strong>View More</strong> on any protocol to inspect how it was built and open the repository.
+            Each protocol below shows the exact projects where I implemented it. Click <strong>View More</strong> on any
+            protocol to inspect how it was built and open the repository.
           </p>
         </div>
         <div class="hero-actions">
           <a class="btn btn-primary" href="index.html#projects">Browse Hardware &amp; Software Projects</a>
           <a class="btn btn-secondary" href="experience.html">Lab, CNC &amp; Industry Experience</a>
-          <a class="btn btn-secondary" href="https://orcid.org/0009-0002-3898-7181" target="_blank" rel="noopener noreferrer">ORCID Profile</a>
+          <a class="btn btn-secondary" href="https://orcid.org/0009-0002-3898-7181" target="_blank"
+            rel="noopener noreferrer">ORCID Profile</a>
           <a class="btn btn-secondary" href="index.html">Back to Home</a>
         </div>
       </div>
@@ -94,7 +105,8 @@
       <div class="section-head">
         <div>
           <h2 id="wired-buses-heading" class="section-title">Board-Level &amp; Wired Communication Protocols</h2>
-          <p class="section-subtitle">Low-level peripheral buses, digital audio, GNSS serial streams, and IR hardware protocols.</p>
+          <p class="section-subtitle">Low-level peripheral buses, digital audio, GNSS serial streams, and IR hardware
+            protocols.</p>
         </div>
       </div>
 
@@ -116,7 +128,8 @@
         <article class="detail-card">
           <span class="detail-meta">High-Speed Four-Wire Bus</span>
           <h3>SPI (Serial Peripheral Interface)</h3>
-          <p>Isolated HSPI and SPI buses with dedicated chip-select lines for LoRa transceivers, TFT screens, and SD cards.</p>
+          <p>Isolated HSPI and SPI buses with dedicated chip-select lines for LoRa transceivers, TFT screens, and SD
+            cards.</p>
           <ul class="card-projects" aria-label="Projects using SPI">
             <li>Pocket Node</li>
             <li>All-in-One Testing</li>
@@ -170,7 +183,8 @@
       <div class="section-head">
         <div>
           <h2 id="wireless-net-heading" class="section-title">RF, Wireless &amp; Network Protocols</h2>
-          <p class="section-subtitle">Long-range off-grid links, short-range mobile pairing, and real-time embedded web telemetry.</p>
+          <p class="section-subtitle">Long-range off-grid links, short-range mobile pairing, and real-time embedded web
+            telemetry.</p>
         </div>
       </div>
 
@@ -234,7 +248,8 @@
       <div class="section-head">
         <div>
           <h2 id="fpga-analog-heading" class="section-title">FPGA, Analog Conditioning, DSP &amp; Power</h2>
-          <p class="section-subtitle">Digital logic, mixed-signal measurement, electromagnetics, and embedded reliability engineering.</p>
+          <p class="section-subtitle">Digital logic, mixed-signal measurement, electromagnetics, and embedded
+            reliability engineering.</p>
         </div>
       </div>
 
@@ -254,7 +269,8 @@
         <article class="detail-card">
           <span class="detail-meta">Mixed-Signal &amp; Sensors</span>
           <h3>ADC Conditioning &amp; Calibration</h3>
-          <p>Scaled resistor dividers, ESP32 ADC1 noise-floor rejection, load-cell force sensing, and pulse IBI tracking.</p>
+          <p>Scaled resistor dividers, ESP32 ADC1 noise-floor rejection, load-cell force sensing, and pulse IBI
+            tracking.</p>
           <ul class="card-projects" aria-label="Projects using ADC conditioning">
             <li>UAV Energy Harvesting</li>
             <li>Tensile Tester (Design Roots)</li>
@@ -268,7 +284,8 @@
         <article class="detail-card">
           <span class="detail-meta">Power &amp; Electromagnetics</span>
           <h3>Energy Harvesting &amp; Power Management</h3>
-          <p>Mutual-induction AC line pickup coils, 3S battery monitoring, 3-second hold power latching, and PWM backlight.</p>
+          <p>Mutual-induction AC line pickup coils, 3S battery monitoring, 3-second hold power latching, and PWM
+            backlight.</p>
           <ul class="card-projects" aria-label="Projects using power electronics">
             <li>UAV Energy Harvesting</li>
             <li>All-in-One Testing</li>
@@ -298,7 +315,8 @@
       <div class="section-head">
         <div>
           <h2 id="tools-cross-heading" class="section-title">Fabrication, Industry &amp; Mentorship</h2>
-          <p class="section-subtitle">Turning circuit schematics and CAD models into physical boards, enclosures, and student learning.</p>
+          <p class="section-subtitle">Turning circuit schematics and CAD models into physical boards, enclosures, and
+            student learning.</p>
         </div>
         <a class="section-action" href="experience.html">View Full Fabrication &amp; Lab Page →</a>
       </div>
@@ -308,7 +326,9 @@
           <span class="detail-meta">ECAD · MCAD · CNC</span>
           <h3>KiCad, CNC Milling, Creo &amp; Laser</h3>
           <p>
-            Schematic capture and PCB layout in <strong>KiCad</strong>, isolation milling on <strong>PCBMat CNC</strong>, <strong>Mach3</strong>, and <strong>LinuxCNC</strong>, 3D mechanical modeling in <strong>Creo Parametric</strong>, laser cutting with <strong>RDWorks</strong>, and vinyl printing.
+            Schematic capture and PCB layout in <strong>KiCad</strong>, isolation milling on <strong>PCBMat
+              CNC</strong>, <strong>Mach3</strong>, and <strong>LinuxCNC</strong>, 3D mechanical modeling in
+            <strong>Creo Parametric</strong>, laser cutting with <strong>RDWorks</strong>, and vinyl printing.
           </p>
         </article>
 
@@ -316,7 +336,9 @@
           <span class="detail-meta">Industry · Hackathon · Teaching</span>
           <h3>Design Roots, CMTI &amp; UG Mentoring</h3>
           <p>
-            Delivered an ESP32 Tensile Testing Machine with <strong>Design Roots</strong> (Bengaluru), participated in the <strong>CMTI Hackathon</strong>, taught <strong>basic electronics to 1st-year UG students</strong>, and mentored peers in <strong>IDT (Innovation &amp; Design Thinking)</strong>.
+            Delivered an ESP32 Tensile Testing Machine with <strong>Design Roots</strong> (Bengaluru), participated in
+            the <strong>CMTI Hackathon</strong>, taught <strong>basic electronics to 1st-year UG students</strong>, and
+            mentored peers in <strong>IDT (Innovation &amp; Design Thinking)</strong>.
           </p>
         </article>
 
@@ -324,7 +346,13 @@
           <span class="detail-meta">Software &amp; Production Apps</span>
           <h3>Mobile, Web &amp; Google Play</h3>
           <p>
-            Beyond hardware, built and shipped Android apps (<a href="https://play.google.com/store/apps/details?id=com.ashish.schedule" target="_blank" rel="noopener noreferrer">Scheduler App</a> and <a href="https://play.google.com/store/apps/details?id=com.ashish.bhagvadgpt" target="_blank" rel="noopener noreferrer">Bhagvad GPT</a> on Google Play, plus <a href="https://github.com/ashishpandey369/DocSky" target="_blank" rel="noopener noreferrer">DocSky</a>) along with web and Windows automation utilities.
+            Beyond hardware, built and shipped Android apps (<a
+              href="https://play.google.com/store/apps/details?id=com.ashish.schedule" target="_blank"
+              rel="noopener noreferrer">Scheduler App</a> and <a
+              href="https://play.google.com/store/apps/details?id=com.ashish.bhagvadgpt" target="_blank"
+              rel="noopener noreferrer">Bhagvad GPT</a> on Google Play, plus <a
+              href="https://github.com/ashishpandey369/DocSky" target="_blank" rel="noopener noreferrer">DocSky</a>)
+            along with web and Windows automation utilities.
           </p>
         </article>
       </div>
@@ -350,11 +378,13 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <span>&copy; 2026 Ashish Pandey</span>
-      <span><a href="index.html">Home</a> · <a href="experience.html">Experience &amp; Lab</a> · <a href="contact.html">Contact</a></span>
+      <span><a href="index.html">Home</a> · <a href="experience.html">Experience &amp; Lab</a> · <a
+          href="contact.html">Contact</a></span>
     </div>
   </footer>
 
   <script src="projects.js?v=6" defer></script>
   <script src="ece.js?v=6" defer></script>
 </body>
+
 </html>

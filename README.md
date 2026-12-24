@@ -10,6 +10,6 @@ Static portfolio website for **Me** (`@ashishpandey369`), built with semantic HT
 - `contact.html` — Dedicated Contact page (WhatsApp, phone, email, LinkedIn, GitHub, and ORCID)
 - `styles.css` — Layered CSS with automatic Light/Dark mode and responsive layout
 - `projects.js` — Structured list of all 25 projects, category filter, search, and theme toggle
-- `assets/profile.png` — Developer profile photo
+- `assets/portrait.jpg` — Enhanced developer portrait photo
 
 ## Adding Project Screenshots Later
